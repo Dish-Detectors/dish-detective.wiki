@@ -8,14 +8,15 @@
 
 Tim: <TG10.4>
 
-Ime tima: Dish Detectors 
+Ime tima: Dish Detectors
+
 Članovi:
-Luka Ražem - voditelj
-Andrea Marić
-Matea Maračić
-Loren Čekada
-Matej Božac
-Ivan Marfat
+* Luka Ražem - voditelj
+* Andrea Marić
+* Matea Maračić
+* Loren Čekada
+* Matej Božac
+* Ivan Marfat
 
 
 Nastavnik: Vlado Sruk
