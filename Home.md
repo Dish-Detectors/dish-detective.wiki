@@ -1,4 +1,4 @@
-# Programsko inženjerstvo ak.god 2025./2026
+# Programsko inženjerstvo ak. god. 2025./2026.
 
 # Sveučilište u Zagrebu
 
