@@ -4,3 +4,4 @@
 | 0.2.1    | Popunili tablicu funkcionalnih zahtjeva | Andrea Marić, Luka Ražem | 20.10.2025. |
 | 0.2.2    | Dodao opis nefunkcionalnih zahtjeva i dionika | Matej Božac | 22.10.2025. |
 | 0.2.3    | Dodao aktore i njihove funkcionalne zahtjeve | Loren Čekada | 22.10.2025. |
+| 0.2.4    | Promijenio zahtjeve za administratora i voditelja menze | Luka Ražem | 22.10.2025. |
