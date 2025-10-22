@@ -2,4 +2,4 @@
 | -------- | -------       | -------- | ------- |
 | 0.1.1    | Dodao opis projekta | Andrea Marić | 19.10.2025. |
 | 0.2.1    | Popunili tablicu funkcionalnih zahtjeva | Andrea Marić, Luka Ražem | 20.10.2025. |
-| 0.3.1    | Dodao opis nefunkcionalnih zahtjeva i dionika | Matej Božac | 22.10.2025. |
+| 0.2.2    | Dodao opis nefunkcionalnih zahtjeva i dionika | Matej Božac | 22.10.2025. |
