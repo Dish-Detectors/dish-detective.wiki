@@ -6,3 +6,4 @@
 | 0.2.3    | Dodao aktore i njihove funkcionalne zahtjeve | Loren Čekada | 22.10.2025. |
 | 0.2.4    | Promijenio zahtjeve za administratora i voditelja menze | Luka Ražem | 22.10.2025. |
 | 0.3.1    | Dodali specifikacije zahtjeva sustava | Matea Maračić, Andrea Marić, Luka Ražem | 23.10.2025. |
+| 0.3.2    | Dodali UML dijagrame | Matea Maračić, Andrea Marić, Luka Ražem | 28.10.2025. |
