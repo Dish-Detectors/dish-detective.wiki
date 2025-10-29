@@ -8,3 +8,4 @@
 | 0.3.1    | Dodali specifikacije zahtjeva sustava | Matea Maračić, Andrea Marić, Luka Ražem | 23.10.2025. |
 | 0.3.2    | Dodali UML dijagrame | Matea Maračić, Andrea Marić, Luka Ražem | 28.10.2025. |
 | 0.3.3    | Dodao dijagram obrasca uporabe | Luka Ražem | 29.10.2025. |
+| 0.3.4    | Popravila nekoliko UML dijagrama | Matea Maračić | 29.10.2025. |
