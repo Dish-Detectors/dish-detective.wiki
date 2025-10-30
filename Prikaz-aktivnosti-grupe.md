@@ -1,4 +1,5 @@
 ## Tablica aktivnosti
+**Kontinuirano osvježavanje**
 
 | Komponenta | Luka Ražem | Andrea Marić | Matea Maračić | Loren Čekada | Matej Božac | Ivan Marfat
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|
@@ -20,3 +21,10 @@
 | Rad na frontendu | | | | | | |
 | Izrada baze podataka | | | | | | |
 | Ispitivanje programskog rješenja | | | | | | |
+| Dijagram razmještaja | | | | | | |
+| Deployment | | | | | | |
+| Upute za puštanje u pogon | | | | | | |
+| Dnevnik sastajanja | | | | | | |
+| Zaključak i budući rad | | | | | | |
+| GitHub i dokumentacija | | | | | | |
+| Izrada prezentacije projekta | | | | | | |
