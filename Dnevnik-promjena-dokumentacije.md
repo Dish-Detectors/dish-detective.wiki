@@ -10,4 +10,5 @@
 | 0.3.3    | Dodao dijagram obrasca uporabe | Luka Ražem | 29.10.2025. |
 | 0.3.4    | Popravila nekoliko UML dijagrama | Matea Maračić | 29.10.2025. |
 | 0.3.5    | Dodao tablicu aktivnosti grupe | Ivan Marfat | 30.10.2025. |
-| 0.3.6    | Promijenio UC3 | Luka Ražem | 2.11.2025. |
+| 0.3.6    | Dodao Clerk u dokumentaciju | Luka Ražem | 2.11.2025. |
+| 0.4.1    | Dodali tekst za arhitekturu i dizajn sustava | Andrea Marić, Luka Ražem | 3.11.2025. |
