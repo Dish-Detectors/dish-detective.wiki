@@ -14,3 +14,4 @@
 | 0.4.1    | Dodali tekst za arhitekturu i dizajn sustava | Andrea Marić, Luka Ražem | 3.11.2025. |
 | 0.4.2    | Dodali sekvencijske dijagrame | Andrea Marić, Luka Ražem | 6.11.2025. |
 | 0.4.3    | Dodao sekvencijske dijagrame | Matej Božac | 6.11.2025. |
+| 0.4.34   | Dodao MVC dijagram | Loren Čekada | 11.11.2025. |
