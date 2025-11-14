@@ -1,20 +1,20 @@
 1. sastanak
-*Datum:15.10.2025.
-*Prisustvovali: Luka Ražem, Andrea Marić, Matea Maračić, Loren Čekada, Matej Božac, Ivan Marfat
-*Teme sastanka:
-**dogovor o provođenju projekta
+- Datum:15.10.2025.
+- Prisustvovali: Luka Ražem, Andrea Marić, Matea Maračić, Loren Čekada, Matej Božac, Ivan Marfat
+- Teme sastanka:
+- dogovor o provođenju projekta
 
 2. sastanak
-*Datum:29.10.2025.
-*Prisustvovali: Luka Ražem, Andrea Marić, Matea Maračić, Loren Čekada, Matej Božac, Ivan Marfat
-*Teme sastanka:
-**razrada i dogovor oko projektnih odgovornosti, planiranje izrade
+- Datum:29.10.2025.
+- Prisustvovali: Luka Ražem, Andrea Marić, Matea Maračić, Loren Čekada, Matej Božac, Ivan Marfat
+- Teme sastanka:
+- razrada i dogovor oko projektnih odgovornosti, planiranje izrade
 
 3. sastanak
-*Datum:9.11.2025.
-*Prisustvovali: Luka Ražem, Andrea Marić, Matea Maračić, Loren Čekada, Matej Božac, Ivan Marfat
-*Teme sastanka:
-**dogovor oko sprinta, nastavak s projektom
+- Datum:9.11.2025.
+- Prisustvovali: Luka Ražem, Andrea Marić, Matea Maračić, Loren Čekada, Matej Božac, Ivan Marfat
+- Teme sastanka:
+- dogovor oko sprinta, nastavak s projektom
 
 ## Tablica aktivnosti
 **Kontinuirano osvježavanje**
