@@ -18,7 +18,7 @@
 | Dijagram komponenti | | | | | | |
 | Rad na backendu | | | | | | |
 | Ogledni dizajn aplikacije | | | | | | |
-| Rad na frontendu | | | | | 12 | |
+| Rad na frontendu | | | | | 15 | |
 | Izrada baze podataka | | | | | | |
 | Ispitivanje programskog rješenja | | | | | | |
 | Dijagram razmještaja | | | | | | |
