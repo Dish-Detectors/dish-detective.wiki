@@ -8,7 +8,7 @@
 | Funkcionalni zahtjevi | | | | | | |
 | Opis pojedinih obrazaca | | | | | | |
 | Dijagram obrazaca | | | | | | |
-| Sekvencijski dijagrami | | | | | 2 | |
+| Sekvencijski dijagrami | | | | | 3 sata | |
 | Opis ostalih zahtjeva | | | | | | |
 | Arhitektura i dizajn sustava | | | | | | |
 | Baza podataka | | | | | | |
