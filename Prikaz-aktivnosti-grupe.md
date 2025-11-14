@@ -8,11 +8,11 @@
 | Funkcionalni zahtjevi | | | | | | |
 | Opis pojedinih obrazaca | | | | | | |
 | Dijagram obrazaca | | | | | | |
-| Sekvencijski dijagrami | | | | | 3 sata | |
+| Sekvencijski dijagrami | | | | | 3 | |
 | Opis ostalih zahtjeva | | | | | | |
 | Arhitektura i dizajn sustava | | | | | | |
 | Baza podataka | | | | | | |
-| Dijagram razreda | | | | | | |
+| Dijagram razreda | | | | | 3 | |
 | Dijagram stanja | | | | | | |
 | Dijagram aktivnosti | | | | | | |
 | Dijagram komponenti | | | | | | |
