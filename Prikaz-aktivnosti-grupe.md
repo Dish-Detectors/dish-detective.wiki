@@ -18,7 +18,7 @@
 | Dijagram komponenti | | | | | | |
 | Rad na backendu | | | | | | |
 | Ogledni dizajn aplikacije | | | | | | |
-| Rad na frontendu | | | | | | |
+| Rad na frontendu | | | | | 18 | |
 | Izrada baze podataka | | | | | | |
 | Ispitivanje programskog rješenja | | | | | | |
 | Dijagram razmještaja | | | | | | |
@@ -26,5 +26,5 @@
 | Upute za puštanje u pogon | | | | | | |
 | Dnevnik sastajanja | | | | | | |
 | Zaključak i budući rad | | | | | | |
-| GitHub i dokumentacija | | | | | | |
+| GitHub i dokumentacija | | | | | 3 | |
 | Izrada prezentacije projekta | | | | | | |
