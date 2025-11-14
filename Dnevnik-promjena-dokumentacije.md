@@ -18,3 +18,4 @@
 | 0.4.5    | Uredila opis projektnog zadatka | Matea Maračić | 12.11.2025. |
 | 0.4.6    | Dodala opise UML dijagrama | Matea Maračić | 13.11.2025. |
 | 0.4.7    | Uredila dokumentaciju, dodala UML dijagrame i opise sekvencijskih dijagrama | Matea Maračić | 14.11.2025. |
+| 0.5.0    | Dodao popis literature
