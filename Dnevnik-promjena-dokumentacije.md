@@ -17,3 +17,4 @@
 | 0.4.4    | Dodao MVC dijagram | Loren Čekada | 11.11.2025. |
 | 0.4.5    | Uredila opis projektnog zadatka | Matea Maračić | 12.11.2025. |
 | 0.4.6    | Dodala opise UML dijagrama | Matea Maračić | 13.11.2025. |
+| 0.4.7    | Uredila dokumentaciju, dodala UML dijagrame i opise sekvencijskih dijagrama | Matea Maračić | 14.11.2025. |
