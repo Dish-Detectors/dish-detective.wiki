@@ -21,7 +21,13 @@ _**Kontinuirano osvježavanje**_
 * Datum: 9. studenog 2025.
 * Prisustvovali: L.Ražem, A.Marić, M.Maračić, L.Čekada, M.Božac, I.Marfat
 * Teme sastanka:
-> * dogovor oko sprinta
+> * dogovor oko 1. sprinta
+
+4. sastanak
+* Datum: 12. siječnja 2026.
+* Prisustvovali: L.Ražem, A.Marić, M.Maračić, L.Čekada, M.Božac, I.Marfat
+* Teme sastanka:
+> * dogovor oko 2. sprinta
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
