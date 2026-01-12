@@ -1,5 +1,4 @@
 # Dnevnik sastajanja
-
 1. sastanak
 * Datum: 15. listopada 2025.
 * Prisustvovali: L.Ražem, A.Marić, M.Maračić, L.Čekada, M.Božac, I.Marfat
