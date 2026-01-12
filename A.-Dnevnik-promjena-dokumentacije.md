@@ -19,5 +19,5 @@
 | 0.4.6    | Dodala opise UML dijagrama | Matea Maračić | 13.11.2025. |
 | 0.4.7    | Uredila dokumentaciju, dodala UML dijagrame i opise sekvencijskih dijagrama | Matea Maračić | 14.11.2025. |
 | 0.5.0    | Dodao popis literature | Andrea Marić | 14.11.2025. |
-| 0.5.1    | Dodala dijagrame | Matea Maračić | 2.1.2026. |
+| 0.5.1    | Promijenila dijagrame | Matea Maračić | 2.1.2026. |
 | 0.5.2    | Dodao novi sastanak | Luka Ražem | 12.1.2026. |
