@@ -1,6 +1,4 @@
-TO DO 
-
-#Dnevnik sastajanja
+# Dnevnik sastajanja
 _**Kontinuirano osvježavanje**_
 
 1. sastanak
