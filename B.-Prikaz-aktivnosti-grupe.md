@@ -46,8 +46,8 @@
 | Arhitektura i dizajn sustava | 5  | 5 | 4 | | | |
 | Baza podataka | 4 | 4 | | | | |
 | Dijagram razreda | | | | | 3 | |
-| Dijagram stanja | | | 2 | | | |
-| Dijagram aktivnosti | | | 2 | | | |
+| Dijagram stanja | | | 3 | | | |
+| Dijagram aktivnosti | | | 3 | | | |
 | Dijagram komponenti | | | | | | |
 | Rad na backendu | 20 | 20 | | | | |
 | Ogledni dizajn aplikacije | | | 30 | | | |
