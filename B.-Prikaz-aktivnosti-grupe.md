@@ -40,7 +40,7 @@
 | Opis projektnog zadatka | | 2 | 3 | | | |
 | Funkcionalni zahtjevi | 5 | 4 | 3 | | 2 | |
 | Opis pojedinih obrazaca | | 2 | 2 | | | |
-| Dijagram obrazaca | 3 | 4 | 5 | | | 5 |
+| Dijagram obrazaca | 3 | 4 | 7 | | | 5 |
 | Sekvencijski dijagrami | 4 | | | | 3 | |
 | Opis ostalih zahtjeva | | | | 5 | | |
 | Arhitektura i dizajn sustava | 5  | 5 | 4 | | | |
@@ -68,9 +68,3 @@ Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kra
 projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
 za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
 na stavku Contributors.
-
-# Kjučni izazovi i rješenja
-
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
