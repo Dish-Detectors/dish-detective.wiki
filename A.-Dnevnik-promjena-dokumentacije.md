@@ -21,3 +21,4 @@
 | 0.5.0    | Dodao popis literature | Andrea Marić | 14.11.2025. |
 | 0.5.1    | Promijenila dijagrame | Matea Maračić | 2.1.2026. |
 | 0.5.2    | Dodao novi sastanak | Luka Ražem | 12.1.2026. |
+| 0.5.3    | Dodala dijagrame stanja i aktivnosti i opise| Matea Maračić | 14.1.2026. |
