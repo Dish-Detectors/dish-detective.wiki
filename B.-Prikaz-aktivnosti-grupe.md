@@ -39,18 +39,18 @@
 | Upravljanje projektom | 2 | 2 | 2 | | | |
 | Opis projektnog zadatka | | 2 | 3 | | | |
 | Funkcionalni zahtjevi | 5 | 4 | 3 | | 2 | |
-| Opis pojedinih obrazaca | | 2 | 5 | | | |
-| Dijagram obrazaca | 3| 4 | | | | 5 |
+| Opis pojedinih obrazaca | | 2 | 2 | | | |
+| Dijagram obrazaca | 3 | 4 | 5 | | | 5 |
 | Sekvencijski dijagrami | 4 | | | | 3 | |
 | Opis ostalih zahtjeva | | | | 5 | | |
 | Arhitektura i dizajn sustava | 5  | 5 | 4 | | | |
 | Baza podataka | 4 | 4 | | | | |
 | Dijagram razreda | | | | | 3 | |
-| Dijagram stanja | | | | | | |
-| Dijagram aktivnosti | | | | | | |
+| Dijagram stanja | | | 2 | | | |
+| Dijagram aktivnosti | | | 2 | | | |
 | Dijagram komponenti | | | | | | |
 | Rad na backendu | 20 | 20 | | | | |
-| Ogledni dizajn aplikacije | | | 30  | | | |
+| Ogledni dizajn aplikacije | | | 30 | | | |
 | Rad na frontendu | 5 | | | | 15 |10 |
 | Izrada baze podataka | 4 | 4 | | | | |
 | Ispitivanje programskog rješenja | | 8 | | 4 | | |
@@ -58,8 +58,8 @@
 | Deployment | | | | | | |
 | Upute za puštanje u pogon | | | | | | |
 | Dnevnik sastajanja | | | | | | |
-| Zaključak i budući rad | | | | | | |
-| GitHub i dokumentacija |5|5 | | 2| 3 |1 |
+| Zaključak i budući rad | | | 2 | | | |
+| GitHub i dokumentacija | 5 | 5 | 6 | 2 | 3 | 1 |
 | Izrada prezentacije projekta | | | | | | |
 
 # Dijagram pregleda promjena 
