@@ -71,7 +71,14 @@ na stavku Contributors.
 
 # Ključni izazovi i rješenja
 ### Zaključno
+Tijekom izrade aplikacije Dish-Detective iskoristili smo prijašnja znanja, ali i stekli brojna nova znanja o web developmentu, puštanju stranice u pogon, vođenju projekta, timskom radu i komunikaciji. Iako je projekt uspješno završen, susreli smo se s brojnim izazovima i problemima koji su od našeg tima zahtijevali komunikaciju, snalažljivost i sposobnosti rješavanja problema. S obzirom na to da je ovaj projekt mnogim studentima prvi susret s projektom na ovoj razini, ovo će znanje zasigurno biti korisno u pravom životu i poslovnoj karijeri.
 
 ### Opis izazova
+1. Držanje plana i rokovi
+Imali smo mnogo odličnih ideja vezaniz za komponente i funkcionalnosti naše stranice te smo morali odlučiti koje od njih ćemo moći implementirati, a koje ćemo morati izbaciti. Nakon toga, problem je bio uspjeti završiti implementaciju svega što smo odabrali u određenom vremenskom periodu. Bilo je teško procijeniti koliko će nam vremena biti potrebno za pojedini dio projekta te smo morali optimizirati i prilagođavati se vremenskim rokovima i mogućnosti tima.
+2. Tehnički problemi
+Zbog toga što je Clerk sposoban upravljati cijelim profilom korisnika, morali smo promijeniti način pohrane korisničkih računa, odnosno ne spremati ih u bazu podataka te nam je to zadalo dodatnu prepreku. Također, morali smo odstupati od klasičnog MVC pristupa arhitekturi zbog Next.js-a. S obzirom na to da smo se susreli s ovim preprekama, morali smo nekoliko puta zastati i mijenjati način na koji ćemo pisati kod.
 
 ### Rješenja
+1. Realno planiranje i točnija pretpostavka o potrebnom vremenu za rješavanje pojedinih zadataka
+2. Zastati, komunicirati i međusobnon razraditi daljnji plan kako bi svi bili upoznati s promjenama u sustavu 
