@@ -46,13 +46,12 @@
 | Dijagram stanja | | | 3 | | | |
 | Dijagram aktivnosti | | | 3 | | | |
 | Dijagram komponenti | | | | 5| | |
-| Dijagram razmjeđtaja | | | | 3| | |
+| Dijagram razmještaja | | | | 3| | |
 | Rad na backendu | 20 | 20 | | | | |
 | Ogledni dizajn aplikacije | | | 30 | | | |
 | Rad na frontendu | 5 | | | | 15 |10 |
 | Izrada baze podataka | 4 | 4 | | | | |
 | Ispitivanje programskog rješenja | | 8 | | 4 | | |
-| Dijagram razmještaja | | | | | | |
 | Deployment | | | | | | |
 | Upute za puštanje u pogon | | | | | | |
 | Dnevnik sastajanja | | | | | | |
