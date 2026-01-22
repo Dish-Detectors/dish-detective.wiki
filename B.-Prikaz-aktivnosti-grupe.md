@@ -26,10 +26,7 @@
 > * dogovor oko 2. sprinta
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+> ![Dijagram komponenata](https://github.com/lukaznj/dish-detective/blob/main/docs/imgs/architecture-diagrams/gantt_chart.png?raw=true)
 
 ## Tablica aktivnosti
 **Kontinuirano osvježavanje**
