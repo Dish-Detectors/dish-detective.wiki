@@ -39,13 +39,14 @@
 | Opis pojedinih obrazaca | | 2 | 2 | | | |
 | Dijagram obrazaca | 3 | 4 | 7 | | | 5 |
 | Sekvencijski dijagrami | 4 | | | | 3 | |
-| Opis ostalih zahtjeva | | | | 5 | | |
+| Opis ostalih zahtjeva | | | | 15 | | |
 | Arhitektura i dizajn sustava | 5  | 5 | 4 | | | |
 | Baza podataka | 4 | 4 | | | | |
 | Dijagram razreda | | | | | 3 | |
 | Dijagram stanja | | | 3 | | | |
 | Dijagram aktivnosti | | | 3 | | | |
-| Dijagram komponenti | | | | | | |
+| Dijagram komponenti | | | | 5| | |
+| Dijagram razmjeđtaja | | | | 3| | |
 | Rad na backendu | 20 | 20 | | | | |
 | Ogledni dizajn aplikacije | | | 30 | | | |
 | Rad na frontendu | 5 | | | | 15 |10 |
@@ -56,7 +57,7 @@
 | Upute za puštanje u pogon | | | | | | |
 | Dnevnik sastajanja | | | | | | |
 | Zaključak i budući rad | | | 2 | | | |
-| GitHub i dokumentacija | 5 | 5 | 6 | 2 | 3 | 1 |
+| GitHub i dokumentacija | 5 | 5 | 6 | 4 | 3 | 1 |
 | Izrada prezentacije projekta | | | | | | |
 
 # Dijagram pregleda promjena 
