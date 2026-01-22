@@ -26,7 +26,7 @@
 > * dogovor oko 2. sprinta
 
 # Plan rada
-> ![Dijagram komponenata](https://github.com/lukaznj/dish-detective/blob/main/docs/imgs/architecture-diagrams/gantt_chart.png?raw=true)
+> ![Plan rada](https://github.com/lukaznj/dish-detective/blob/main/docs/imgs/architecture-diagrams/gantt_chart.png?raw=true)
 
 ## Tablica aktivnosti
 **Kontinuirano osvježavanje**
