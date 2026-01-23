@@ -61,10 +61,7 @@
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+![slika](https://github.com/lukaznj/dish-detective/blob/main/docs/imgs/architecture-diagrams/commits.png?raw=true)
 
 # Ključni izazovi i rješenja
 ### Zaključno
