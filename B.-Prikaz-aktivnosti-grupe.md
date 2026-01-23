@@ -49,7 +49,7 @@
 | Dijagram razmještaja | | | | 3| | |
 | Rad na backendu | 20 | 20 | | | | |
 | Ogledni dizajn aplikacije | | | 30 | | | |
-| Rad na frontendu | 40 | | | | 15 |10 |
+| Rad na frontendu | 40 | | |10 | 15 |10 |
 | Izrada baze podataka | 4 | 4 | | | | |
 | Ispitivanje programskog rješenja | 1 | 8 | | 4 | | |
 | Deployment | 10 | | | | | |
