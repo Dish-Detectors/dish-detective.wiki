@@ -42,21 +42,21 @@
 | Opis ostalih zahtjeva | 3 | | | 15 | | |
 | Arhitektura i dizajn sustava | 5  | 5 | 4 | | | |
 | Baza podataka | 4 | 4 | | | | |
-| Dijagram razreda |  | | | | 3 | |
+| Dijagram razreda |  | | | | 5 | |
 | Dijagram stanja | | | 3 | | | |
 | Dijagram aktivnosti | | | 3 | | | |
 | Dijagram komponenti | | | | 5| | |
 | Dijagram razmještaja | | | | 3| | |
 | Rad na backendu | 20 | 20 | | | | |
 | Ogledni dizajn aplikacije | | | 30 | | | |
-| Rad na frontendu | 40 | | |10 | 15 |10 |
+| Rad na frontendu | 40 | | |10 | 27 |10 |
 | Izrada baze podataka | 4 | 4 | | | | |
-| Ispitivanje programskog rješenja | 1 | 8 | | 4 | | |
+| Ispitivanje programskog rješenja | 1 | 8 | | 4 | 2 | |
 | Deployment | 10 | | | | | |
 | Upute za puštanje u pogon | 3 | | | | | |
 | Dnevnik sastajanja | 1 | | | | | |
 | Zaključak i budući rad | | | 2 | | | |
-| GitHub i dokumentacija | 5 | 5 | 6 | 4 | 3 | 1 |
+| GitHub i dokumentacija | 5 | 5 | 6 | 4 | 5 | 1 |
 | Izrada prezentacije projekta | | | | | | |
 
 # Dijagram pregleda promjena 
