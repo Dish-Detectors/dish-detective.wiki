@@ -25,3 +25,4 @@
 | 0.5.4    | Popunili Tehnologije za implementaciju aplikacije | Andrea Marić, Matea Maračić | 21.1.2026. |
 | 0.5.5    | Dodao plan rada, dijagrame komponenti i razmještaja  | Loren Čekada| 22.1.2026. |
 | 0.6.0    | Dodao upute za puštanje u pogon  | Luka Ražem | 23.1.2026. |
+| 0.7.0    | Dodao testove i opis testova  | Andrea Marić | 23.1.2026. |
