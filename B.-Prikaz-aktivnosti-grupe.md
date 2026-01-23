@@ -43,7 +43,7 @@
 | Arhitektura i dizajn sustava | 5  | 5 | 4 | | | |
 | Baza podataka | 4 | 4 | | | | |
 | Dijagram razreda |  | | | | 5 | |
-| Dijagram stanja | | | 3 | | | |
+| Dijagram stanja | | | 4 | | | |
 | Dijagram aktivnosti | | | 3 | | | |
 | Dijagram komponenti | | | | 5| | |
 | Dijagram razmještaja | | | | 3| | |
@@ -57,7 +57,7 @@
 | Dnevnik sastajanja | 1 | | | | | |
 | Zaključak i budući rad | | | 2 | | | |
 | GitHub i dokumentacija | 5 | 5 | 6 | 4 | 5 | 1 |
-| Izrada prezentacije projekta | | | | | | |
+| Izrada prezentacije projekta | | | 6 | | | |
 
 # Dijagram pregleda promjena 
 
