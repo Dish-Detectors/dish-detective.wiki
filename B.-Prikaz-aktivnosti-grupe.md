@@ -33,28 +33,28 @@
 
 | Komponenta | Luka Ražem | Andrea Marić | Matea Maračić | Loren Čekada | Matej Božac | Ivan Marfat
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|
-| Upravljanje projektom | 2 | 2 | 2 | | | |
-| Opis projektnog zadatka | | 2 | 3 | | | |
+| Upravljanje projektom | 3 | 2 | 2 | | | |
+| Opis projektnog zadatka | 3 | 2 | 3 | | | |
 | Funkcionalni zahtjevi | 5 | 4 | 3 | | 2 | |
-| Opis pojedinih obrazaca | | 2 | 2 | | | |
+| Opis pojedinih obrazaca | 2 | 2 | 2 | | | |
 | Dijagram obrazaca | 3 | 4 | 7 | | | 5 |
 | Sekvencijski dijagrami | 4 | | | | 3 | |
-| Opis ostalih zahtjeva | | | | 15 | | |
+| Opis ostalih zahtjeva | 3 | | | 15 | | |
 | Arhitektura i dizajn sustava | 5  | 5 | 4 | | | |
 | Baza podataka | 4 | 4 | | | | |
-| Dijagram razreda | | | | | 3 | |
+| Dijagram razreda |  | | | | 3 | |
 | Dijagram stanja | | | 3 | | | |
 | Dijagram aktivnosti | | | 3 | | | |
 | Dijagram komponenti | | | | 5| | |
 | Dijagram razmještaja | | | | 3| | |
 | Rad na backendu | 20 | 20 | | | | |
 | Ogledni dizajn aplikacije | | | 30 | | | |
-| Rad na frontendu | 5 | | | | 15 |10 |
+| Rad na frontendu | 40 | | | | 15 |10 |
 | Izrada baze podataka | 4 | 4 | | | | |
-| Ispitivanje programskog rješenja | | 8 | | 4 | | |
-| Deployment | | | | | | |
-| Upute za puštanje u pogon | | | | | | |
-| Dnevnik sastajanja | | | | | | |
+| Ispitivanje programskog rješenja | 1 | 8 | | 4 | | |
+| Deployment | 10 | | | | | |
+| Upute za puštanje u pogon | 3 | | | | | |
+| Dnevnik sastajanja | 1 | | | | | |
 | Zaključak i budući rad | | | 2 | | | |
 | GitHub i dokumentacija | 5 | 5 | 6 | 4 | 3 | 1 |
 | Izrada prezentacije projekta | | | | | | |
