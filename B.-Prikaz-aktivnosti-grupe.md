@@ -37,10 +37,10 @@
 | Opis projektnog zadatka | 3 | 2 | 3 | | | |
 | Funkcionalni zahtjevi | 5 | 4 | 3 | | 2 | |
 | Opis pojedinih obrazaca | 2 | 2 | 2 | | | |
-| Dijagram obrazaca | 3 | 4 | 7 | | | 5 |
+| Dijagram obrazaca | 3 | 4 | 6 | | | 5 |
 | Sekvencijski dijagrami | 4 | | | | 3 | |
 | Opis ostalih zahtjeva | 3 | | | 15 | | |
-| Arhitektura i dizajn sustava | 5  | 5 | 4 | | | |
+| Arhitektura i dizajn sustava | 5  | 5 | 3 | | | |
 | Baza podataka | 4 | 4 | | | | |
 | Dijagram razreda |  | | | | 5 | |
 | Dijagram stanja | | | 4 | | | |
@@ -48,7 +48,7 @@
 | Dijagram komponenti | | | | 5| | |
 | Dijagram razmještaja | | | | 3| | |
 | Rad na backendu | 20 | 20 | | | | |
-| Ogledni dizajn aplikacije | | | 30 | | | |
+| Ogledni dizajn aplikacije | | | 27 | | | |
 | Rad na frontendu | 40 | | |10 | 27 | 45 |
 | Izrada baze podataka | 4 | 4 | | | | |
 | Ispitivanje programskog rješenja | 1 | 8 | | 4 | 2 | |
@@ -57,7 +57,7 @@
 | Dnevnik sastajanja | 1 | | | | | |
 | Zaključak i budući rad | | | 2 | | | |
 | GitHub i dokumentacija | 5 | 5 | 6 | 4 | 5 | 1 |
-| Izrada prezentacije projekta | | | 6 | | | |
+| Izrada prezentacije projekta | | | 5 | | | |
 
 # Dijagram pregleda promjena 
 
